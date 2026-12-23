@@ -12,8 +12,46 @@ import { Dialog, DialogContent, DialogFooter, DialogHeader, DialogTitle } from '
 - Cancel is `outline` and comes before the primary. Footer buttons are `sm`.
 - Every dialog needs a `DialogTitle`.
 - It fits a 360px screen and scrolls after 90% of the height.
-- To confirm an action, use [Confirm Dialog](/docs/shared/confirm-dialog).
+- To confirm an action, use [Confirm Dialog](/docs/components/confirm-dialog).
 
 ## Source
 
 <SourceCode path="ui/dialog.tsx" />
+
+## Clone and shift
+
+A dialog that duplicates a record and moves all its dates together.
+
+<ComponentPreview name="clone-and-shift-dialog/demo" />
+
+### Usage
+
+```tsx
+import CloneAndShiftDialog from '@/components/shared/CloneAndShiftDialog'
+```
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "open, onOpenChange", type: "", description: "Visibility." },
+    { name: "noun", type: "string", description: "What is copied, e.g. \"submittal\"." },
+    { name: "sourceName", type: "string", description: "Name of the original." },
+    { name: "dates", type: "{ label, value? }[]", description: "The first with a value is edited. The rest move with it." },
+    { name: "onConfirm", type: "({ name, shiftDays }) => Promise<void>", description: "Throw to keep the dialog open." },
+    { name: "named", type: "boolean", default: "true", description: "False hides the name field." },
+    { name: "startDate", type: "string", description: "Date offered first." },
+    { name: "children", type: "ReactNode", description: "Extra choices." },
+  ]}
+/>
+
+### Guidelines
+
+- It previews old and new dates before saving.
+- The caller shows the error message.
+
+### Source
+
+<SourceCode path="shared/CloneAndShiftDialog.tsx" />
+
+<SourceCode path="shared/cloneShift.ts" />

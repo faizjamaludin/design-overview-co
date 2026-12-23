@@ -1,0 +1,61 @@
+<ComponentPreview name="quick-chips/demo" />
+
+## Usage
+
+```tsx
+import QuickChips from '@/components/shared/QuickChips'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "chips", type: "{ value, label }[]", description: "Choices." },
+    { name: "onPick", type: "(value) => void", description: "Chosen value." },
+    { name: "selected", type: "string", description: "Highlights the current one." },
+    { name: "disabled, className", type: "", description: "As usual." },
+  ]}
+/>
+
+## Guidelines
+
+- A shortcut beside an input, not a replacement for it.
+- Chips are 24px, and 40px on touch.
+
+## Source
+
+<SourceCode path="shared/QuickChips.tsx" />
+
+<SourceCode path="shared/quickChipPresets.ts" />
+
+## Date offsets
+
+Built on Quick Chips, it sets a date a few days, months or a year ahead.
+
+<ComponentPreview name="date-offset-chips/demo" />
+
+### Usage
+
+```tsx
+import DateOffsetChips from '@/components/shared/DateOffsetChips'
+```
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "onPick", type: "(isoDate) => void", description: "The new date, YYYY-MM-DD." },
+    { name: "base", type: "string", description: "Date counted from. Today if empty." },
+    { name: "offsets", type: "string[]", default: "+3d +7d +14d +30d +6m +1y", description: "Which to offer." },
+    { name: "disabled, className", type: "", description: "As usual." },
+  ]}
+/>
+
+### Guidelines
+
+- Place it under the date input it changes.
+- Month and year offsets stop at the end of a shorter month.
+
+### Source
+
+<SourceCode path="shared/DateOffsetChips.tsx" />

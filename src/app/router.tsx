@@ -2,6 +2,7 @@ import type { MDXContent } from 'mdx/types'
 import { createBrowserRouter, Navigate, type RouteObject } from 'react-router-dom'
 import { docPages, navigation, type DocPageEntry } from '@/config/navigation'
 import { DocsLayout } from '@/layouts/docs-layout'
+import { HomePage } from '@/pages/home-page'
 import { RootLayout } from '@/layouts/root-layout'
 import { NotFoundPage } from '@/pages/not-found-page'
 
@@ -26,7 +27,7 @@ export const router = createBrowserRouter([
     // Shown while the first lazy route loads on a direct visit
     hydrateFallbackElement: <div className="min-h-svh" />,
     children: [
-      { index: true, element: <Navigate to={docPages[0].href} replace /> },
+      { index: true, element: <HomePage /> },
       {
         path: 'docs',
         element: <DocsLayout />,

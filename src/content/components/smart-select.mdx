@@ -1,0 +1,75 @@
+<ComponentPreview name="smart-select/demo" />
+
+## Usage
+
+```tsx
+import SmartSelect from '@/components/shared/SmartSelect'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "value, onValueChange", type: "string", description: "Selection." },
+    { name: "options", type: "SmartOption[]", description: "Fixed list." },
+    { name: "search", type: "(query) => Promise<SmartOption[]>", description: "Lookup, instead of options." },
+    { name: "selectedLabel", type: "string", description: "Label for a saved value in search mode." },
+    { name: "onCreate, createLabel", type: "", description: "Adds an \"Add\" row." },
+    { name: "autoFill", type: "{ source, defaultValue }", description: "Shows an Auto Fill Badge." },
+    { name: "clearable", type: "boolean", default: "false", description: "Shows a clear button." },
+    { name: "placeholder, searchPlaceholder, emptyMessage, disabled, debounceMs, className", type: "", description: "As usual." },
+  ]}
+/>
+
+## Guidelines
+
+- The default searchable picker for form fields.
+- The add row hides when an option already has that name.
+- Give options a `group` to show headings.
+
+## Source
+
+<SourceCode path="shared/SmartSelect.tsx" />
+
+<SourceCode path="shared/smartSelectHelpers.ts" />
+
+## Project and client
+
+Two pickers built on Smart Select. They return a record’s id.
+
+<ComponentPreview name="record-selects/demo" />
+
+### Usage
+
+```tsx
+import ProjectSelect from '@/components/shared/ProjectSelect'
+import ClientSelect from '@/components/shared/ClientSelect'
+```
+
+<Callout variant="info">
+The preview uses sample records. Nothing is saved.
+</Callout>
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "value", type: "string", description: "Record id, or empty." },
+    { name: "onChange", type: "(id) or (id, name)", description: "ClientSelect also gives the name." },
+    { name: "noneLabel (project)", type: "string | null", default: "'No project'", description: "The \"no project\" row. Null requires a choice." },
+    { name: "creatable (project)", type: "boolean", default: "false", description: "Allows adding by name." },
+    { name: "name (client)", type: "string", description: "Label for a saved value." },
+  ]}
+/>
+
+### Guidelines
+
+- Always store the id, never a typed name.
+- Use `creatable` in forms, not in filters. ClientSelect can always create.
+- ProjectSelect loads the first 100 projects only.
+
+### Source
+
+<SourceCode path="shared/ProjectSelect.tsx" />
+
+<SourceCode path="shared/ClientSelect.tsx" />
