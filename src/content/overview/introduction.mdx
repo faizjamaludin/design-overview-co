@@ -1,0 +1,21 @@
+This site documents the UI of **ConstructOS**, a construction management platform for Malaysian contractors. It describes what the app's code does today.
+
+## The look
+
+A flat, bordered, blue-accented console. No shadows on cards, no gradients, and two fonts only: Poppins and Inter. There is no dark theme.
+
+## Sections
+
+- [Foundation](/docs/foundation): colour, typography, spacing, radius, shadow and icons.
+- [Components](/docs/components): the base primitives, each with a live preview, the source and its rules.
+- [Shared](/docs/shared): components built for ConstructOS on top of them.
+
+## Source of truth
+
+Component files under `src/components` (with the hooks and helpers they need), and the tokens in `src/styles/tokens.css`, are copies from `constructos-fe` (commit `c959a8a`). Change the app first, then copy the file again.
+
+Previews that need the API use sample stand-ins under `src/services`.
+
+## Not documented yet
+
+- Module pages with their own patterns, such as the BQ review, the Gantt programme and Settings.

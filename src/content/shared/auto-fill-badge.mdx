@@ -1,0 +1,27 @@
+<ComponentPreview name="auto-fill-badge/demo" />
+
+## Usage
+
+```tsx
+import AutoFillBadge from '@/components/shared/AutoFillBadge'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "source", type: "string", description: "Where the value came from." },
+    { name: "overridden", type: "boolean", default: "false", description: "The user changed it." },
+    { name: "onReset", type: "() => void", description: "Restores it. Reset shows only when overridden." },
+    { name: "className", type: "string", description: "Extra classes." },
+  ]}
+/>
+
+## Guidelines
+
+- Put it directly under the field.
+- Keep the value editable. Edited values turn amber.
+
+## Source
+
+<SourceCode path="shared/AutoFillBadge.tsx" />

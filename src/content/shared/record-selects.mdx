@@ -1,0 +1,36 @@
+<ComponentPreview name="record-selects/demo" />
+
+## Usage
+
+```tsx
+import ProjectSelect from '@/components/shared/ProjectSelect'
+import ClientSelect from '@/components/shared/ClientSelect'
+```
+
+<Callout variant="info">
+The preview uses sample records. Nothing is saved.
+</Callout>
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "value", type: "string", description: "Record id, or empty." },
+    { name: "onChange", type: "(id) or (id, name)", description: "ClientSelect also gives the name." },
+    { name: "noneLabel (project)", type: "string | null", default: "'No project'", description: "The \"no project\" row. Null requires a choice." },
+    { name: "creatable (project)", type: "boolean", default: "false", description: "Allows adding by name." },
+    { name: "name (client)", type: "string", description: "Label for a saved value." },
+  ]}
+/>
+
+## Guidelines
+
+- Always store the id, never a typed name.
+- Use `creatable` in forms, not in filters. ClientSelect can always create.
+- ProjectSelect loads the first 100 projects only.
+
+## Source
+
+<SourceCode path="shared/ProjectSelect.tsx" />
+
+<SourceCode path="shared/ClientSelect.tsx" />

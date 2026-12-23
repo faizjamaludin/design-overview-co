@@ -1,0 +1,31 @@
+<ComponentPreview name="async-search-select/demo" />
+
+## Usage
+
+```tsx
+import AsyncSearchSelect from '@/components/shared/AsyncSearchSelect'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "value", type: "string", description: "Selected id, or empty." },
+    { name: "displayValue", type: "string", description: "Text on the trigger." },
+    { name: "onSelect", type: "(option) => void", description: "Called with { id, label, sublabel }." },
+    { name: "search", type: "(query) => Promise<option[]>", description: "The lookup." },
+    { name: "minChars", type: "number", default: "1", description: "Characters before it searches." },
+    { name: "debounceMs", type: "number", default: "300", description: "Delay after typing." },
+    { name: "placeholder, emptyMessage", type: "string", description: "Trigger and no-result text." },
+    { name: "disabled, className", type: "", description: "As usual." },
+  ]}
+/>
+
+## Guidelines
+
+- 32px high, for dense rows such as line items.
+- For a normal form field use [Smart Select](/docs/shared/smart-select).
+
+## Source
+
+<SourceCode path="shared/AsyncSearchSelect.tsx" />

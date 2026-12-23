@@ -1,0 +1,43 @@
+<ComponentPreview name="input/demo" />
+
+## Usage
+
+```tsx
+import { Input } from '@/components/ui/input'
+import FormField from '@/components/shared/FormField'
+
+<FormField label="Client Name" required error={errors.client}>
+  <Input value={client} onChange={(e) => setClient(e.target.value)} />
+</FormField>
+```
+
+## With Form Field
+
+`FormField` adds the label, the required dot, a hint slot and the error message.
+
+<ComponentPreview name="input/form-field" />
+
+## Form Field props
+
+<PropsTable
+  rows={[
+    { name: 'label', type: 'string', description: 'Field label.' },
+    { name: 'required', type: 'boolean', default: 'false', description: 'Shows a red dot after the label.' },
+    { name: 'error', type: 'string', description: 'Message under the control, announced as an alert.' },
+    { name: 'hint', type: 'ReactNode', description: 'Sits beside the label, such as an InfoTip.' },
+    { name: 'action', type: 'ReactNode', description: 'Control on the right of the label row.' },
+    { name: 'className', type: 'string', description: 'Classes on the wrapper.' },
+  ]}
+/>
+
+## Guidelines
+
+- Every field has a visible label. A placeholder is an example, not a label.
+- A value from a fixed set is a Select, not a text input.
+- Inputs are 36px high, and at least 40px with 16px text on touch.
+
+## Source
+
+<SourceCode path="ui/input.tsx" />
+
+<SourceCode path="shared/FormField.tsx" />

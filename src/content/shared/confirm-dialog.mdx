@@ -1,0 +1,42 @@
+<ComponentPreview name="confirm-dialog/demo" />
+
+## Usage
+
+```tsx
+import { ConfirmDialog } from '@/components/shared/ConfirmDialog'
+
+<ConfirmDialog
+  open={open}
+  onOpenChange={setOpen}
+  title="Delete Claim"
+  description="This will permanently delete the claim."
+  confirmLabel="Delete Claim"
+  destructive
+  onConfirm={remove}
+/>
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: 'open', type: 'boolean', description: 'Whether the dialog shows.' },
+    { name: 'onOpenChange', type: '(open: boolean) => void', description: 'Called when it asks to close.' },
+    { name: 'title', type: 'string', description: 'The action, in Title Case.' },
+    { name: 'description', type: 'string', description: 'What will happen.' },
+    { name: 'confirmLabel', type: 'string', default: "'Confirm'", description: 'Confirm button text.' },
+    { name: 'destructive', type: 'boolean', default: 'false', description: 'Red icon and button. variant="destructive" does the same.' },
+    { name: 'onConfirm', type: '() => void', description: 'Runs the action. The dialog does not close itself.' },
+    { name: 'onCancel', type: '() => void', description: 'Runs on Cancel, Escape or an outside click.' },
+    { name: 'loading', type: 'boolean', default: 'false', description: 'Disables both buttons.' },
+  ]}
+/>
+
+## Guidelines
+
+- Name the action on the confirm button, such as "Delete Claim", not "OK".
+- Pass `destructive` for anything that deletes or cannot be undone.
+
+## Source
+
+<SourceCode path="shared/ConfirmDialog.tsx" />

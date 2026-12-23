@@ -1,0 +1,25 @@
+<ComponentPreview name="sheet/demo" />
+
+## Usage
+
+```tsx
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "side (SheetContent)", type: "'top' | 'right' | 'bottom' | 'left'", default: "'right'", description: "Edge it opens from." },
+  ]}
+/>
+
+## Guidelines
+
+- For details or a pick list beside the current page.
+- Every sheet needs a `SheetTitle`.
+- It has no padding of its own. Add it per section.
+
+## Source
+
+<SourceCode path="ui/sheet.tsx" />

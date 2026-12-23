@@ -6,7 +6,7 @@ import tseslint from 'typescript-eslint'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist']),
+  globalIgnores(['dist', 'src/components/{ui,shared,access-levels}', 'src/hooks/{useFieldDraft,useOnlineStatus,draftScope}.ts', 'src/lib/{errors,onlyoffice,url}.ts', 'src/components/{layout/{Topbar,Sidebar,MobileNavDrawer}.tsx,crm/**}']) /* copied from constructos-fe, kept unchanged */,
   {
     files: ['**/*.{ts,tsx}'],
     extends: [

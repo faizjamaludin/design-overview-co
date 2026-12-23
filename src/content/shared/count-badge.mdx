@@ -1,0 +1,25 @@
+<ComponentPreview name="count-badge/demo" />
+
+## Usage
+
+```tsx
+import { CountBadge } from '@/components/shared/CountBadge'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "count", type: "number", description: "The number." },
+    { name: "active", type: "boolean", default: "false", description: "For use on a filled button." },
+  ]}
+/>
+
+## Guidelines
+
+- Never write counts as text such as "Change Orders (2)".
+- Hide it when the count is zero.
+
+## Source
+
+<SourceCode path="shared/CountBadge.tsx" />

@@ -1,0 +1,63 @@
+The app fills the screen, with no outer padding. A 48px top bar sits above a 240px sidebar and a scrolling main area. Every page is a header and a scrolling body.
+
+Previews are shown at desktop width with sample data. Open the full page and narrow the window to see the phone and tablet behaviour.
+
+| Width | Sidebar |
+| --- | --- |
+| Below 768px | Hidden. The menu button in the top bar opens it as a drawer |
+| 768px to 1023px | Starts as a 72px rail |
+| 1024px and up | Full 240px. It can be collapsed to the rail |
+
+## App shell
+
+<LayoutPreview slug="app-shell" title="App shell" />
+
+The page pattern, from the top: header with title, breadcrumb and actions; a row of stats; then the main card.
+
+```tsx
+<div className="flex flex-col h-full">
+  <div className="bg-[var(--color-surface-raised)] border-b border-[var(--color-border)] px-4 sm:px-6 py-4 ... shrink-0">
+    {/* back button, title, breadcrumb | status, actions */}
+  </div>
+  <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-5">{/* stats, cards */}</div>
+</div>
+```
+
+The app repeats this markup in each page. The previews collect it in two helpers:
+
+<SourceCode path="../examples/layout/parts.tsx" />
+
+## Dashboard
+
+<LayoutPreview slug="dashboard" title="Dashboard" />
+
+Stats first, then records in two thirds and alerts and shortcuts in one third from 1280px. Below that they stack.
+
+## List
+
+<LayoutPreview slug="list" title="List" />
+
+- Filter bar inside the card, above the table. On phones the search takes a full row.
+- The row opens the record. Row actions sit in a menu that stops the row click.
+- Delete asks for confirmation.
+- An empty result shows an [Empty State](/docs/shared/empty-state).
+
+## Detail
+
+<LayoutPreview slug="detail" title="Detail" />
+
+Back button in the header, with the record's status beside its actions. Stats, then information and history side by side.
+
+## Form
+
+<LayoutPreview slug="form" title="Form" />
+
+- Save actions are in the page header, not under the form.
+- Fields are grouped into cards: three columns for short fields, one on phones.
+- Errors show under their field.
+
+## Kanban
+
+<LayoutPreview slug="kanban" title="Kanban" />
+
+Six fixed-width columns that scroll sideways. The preview uses the app's own column and card components.

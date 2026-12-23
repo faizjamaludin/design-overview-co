@@ -1,0 +1,25 @@
+<ComponentPreview name="badge/variants" />
+
+## Usage
+
+```tsx
+import { Badge } from '@/components/ui/badge'
+
+<Badge variant="success">Approved</Badge>
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: 'variant', type: "'default' | 'secondary' | 'success' | 'warning' | 'destructive' | 'info' | 'outline'", default: "'default'", description: 'Colour. Only outline has a visible border.' },
+  ]}
+/>
+
+## Guidelines
+
+Badges are flat `radius-xs` chips. Match the colour to the meaning, and always write the state as text.
+
+## Source
+
+<SourceCode path="ui/badge.tsx" />

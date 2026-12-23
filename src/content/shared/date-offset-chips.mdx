@@ -1,0 +1,27 @@
+<ComponentPreview name="date-offset-chips/demo" />
+
+## Usage
+
+```tsx
+import DateOffsetChips from '@/components/shared/DateOffsetChips'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "onPick", type: "(isoDate) => void", description: "The new date, YYYY-MM-DD." },
+    { name: "base", type: "string", description: "Date counted from. Today if empty." },
+    { name: "offsets", type: "string[]", default: "+3d +7d +14d +30d +6m +1y", description: "Which to offer." },
+    { name: "disabled, className", type: "", description: "As usual." },
+  ]}
+/>
+
+## Guidelines
+
+- Place it under the date input it changes.
+- Month and year offsets stop at the end of a shorter month.
+
+## Source
+
+<SourceCode path="shared/DateOffsetChips.tsx" />

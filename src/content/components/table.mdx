@@ -1,0 +1,18 @@
+<ComponentPreview name="table/demo" />
+
+## Usage
+
+```tsx
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
+```
+
+## Guidelines
+
+- Put the table inside a bordered card. It scrolls sideways itself.
+- Below 768px it keeps a 720px minimum width and cells don't wrap. Add `whitespace-normal` to long-text cells.
+- Every row has a hover state and a pointer cursor, so make rows open their record.
+- Show an empty state or `—` when there is no data. Never fill with made-up values.
+
+## Source
+
+<SourceCode path="ui/table.tsx" />

@@ -1,0 +1,28 @@
+<ComponentPreview name="pagination/demo" />
+
+## Usage
+
+```tsx
+import { Pagination } from '@/components/shared/Pagination'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "page", type: "number", description: "Current page, from 1." },
+    { name: "pageSize", type: "number", description: "Rows per page." },
+    { name: "total", type: "number", description: "Total rows." },
+    { name: "onPageChange", type: "(page) => void", description: "Go to a page." },
+  ]}
+/>
+
+## Guidelines
+
+- Sits at the bottom of the table card.
+- Hidden when there is one page. Shows up to five page numbers.
+- The arrow buttons have no `aria-label`.
+
+## Source
+
+<SourceCode path="shared/Pagination.tsx" />

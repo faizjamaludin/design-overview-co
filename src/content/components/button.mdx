@@ -1,0 +1,45 @@
+<ComponentPreview name="button/demo" />
+
+## Usage
+
+```tsx
+import { Button } from '@/components/ui/button'
+
+<Button variant="outline">Cancel</Button>
+```
+
+## Examples
+
+### Variants
+
+<ComponentPreview name="button/variants" />
+
+### Sizes
+
+<ComponentPreview name="button/sizes" />
+
+### With an icon
+
+<ComponentPreview name="button/with-icon" />
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: 'variant', type: "'default' | 'outline' | 'secondary' | 'ghost' | 'destructive' | 'link'", default: "'default'", description: 'Visual style.' },
+    { name: 'size', type: "'default' | 'sm' | 'lg' | 'icon'", default: "'default'", description: '36, 32, 40 and 36px. All but lg grow to at least 40px on touch.' },
+    { name: 'asChild', type: 'boolean', default: 'false', description: 'Puts the button styles on the child, such as a Link.' },
+  ]}
+/>
+
+## Guidelines
+
+Use `<Button>` with a `variant` and `size`. Don't pass colour classes.
+
+- **One primary** (`default`) per view. Cancel and other actions are `outline`.
+- **Destructive** is an outlined red button. Confirm it with a [Confirm Dialog](/docs/shared/confirm-dialog).
+- Give every icon-only button an `aria-label`.
+
+## Source
+
+<SourceCode path="ui/button.tsx" />

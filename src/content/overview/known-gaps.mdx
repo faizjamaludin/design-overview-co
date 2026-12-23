@@ -1,0 +1,19 @@
+Found while documenting. The docs show the code as it is; nothing here has been changed in the app.
+
+| Area | What the code does | What the rule or token says |
+| --- | --- | --- |
+| Product name | The top bar, the PWA manifest and the saved-draft key say ContractOS | The name is ConstructOS |
+| PWA theme colour | `vite.config.ts` uses `#5A52E8` (purple) | The brand colour is `#0051C3` |
+| Heading font | Components use `font-[var(--font-heading)]`, which Tailwind v4 does not read as a font family. See [Typography](/docs/foundation/typography) | Poppins for headings and buttons |
+| Stat Card | Accepts `icon` and `iconColor` but shows neither | The UI rules show a coloured icon per card |
+| Colour classes on buttons | Confirm Dialog, Pagination and Empty State repeat colours in `className` | The `variant` already sets them |
+| Confirm Dialog | Red styling only when `destructive` is passed. Delete Claim on the Claims page does not pass it | Delete actions should look destructive |
+| Icon sizes | 13px is the most common size, with 9 to 40px also in use | No size scale is written down |
+| Animation classes | Dialogs, selects and the accordion use animation classes, but `tw-animate-css` is not imported, so they do nothing | |
+| Buttons | 95 raw `<button>` elements next to 574 `<Button>` | |
+| Search selects | Async Search Select is 32px with `radius-md`; Smart Select and Searchable Select are 36px with `radius-sm` and overlap | One picker style |
+| Field wrappers | `Field` and `FormField` both exist | One wrapper |
+| Checkboxes | `ui/checkbox` and `access-levels/CheckBox` both exist; the second has no `role` or `aria-checked` | One accessible component |
+| File Dropzone | Dropped files skip the `accept` filter | Only listed types |
+| Unused files | `ScrollArea` has no users and `SkeletonTable.tsx` is empty | |
+| Detail grid | The Claim page uses `col-span-3` and `col-span-2` inside `grid-cols-2` below 768px, so the two cards end up uneven widths. See [Layout](/docs/foundation/layout#detail) | Full width on phones |

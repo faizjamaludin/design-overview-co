@@ -1,0 +1,84 @@
+/* Copied from constructos-fe/src/index.css. Do not edit here: change the app first, then copy again. */
+
+@theme static {
+  /* ─── Fonts ───────────────────────────────────────────────── */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Override Tailwind defaults so font-sans/serif/mono all resolve to our fonts */
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Poppins', sans-serif;
+
+  /* ─── Brand palette (base: #0051C3 blue; Cloudflare-style console) ── */
+  --color-brand-50:  #F0F6FF;
+  --color-brand-100: #E6EFFC;
+  --color-brand-200: #CFE0FB;
+  --color-brand-300: #9DC0F5;
+  --color-brand-400: #4F8FE8;
+  --color-brand-500: #0051C3;
+  --color-brand-600: #0051C3;
+  --color-brand-700: #003E99;
+  --color-brand-800: #002F75;
+  --color-brand-900: #00214F;
+  --color-brand-950: #00132E;
+  --color-brand-light: #4F8FE8;
+  --color-brand-deep: #003E99;
+  --color-brand-ring: #0051c31f;
+  --color-accent-orange: #F6821F;
+
+  /* ─── Surface ─────────────────────────────────────────────── */
+  --color-canvas: #FFFFFF;
+  --color-frame: #FFFFFF;
+  --color-page: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #FFFFFF;
+  --color-surface-overlay: #F7F7F7;
+  --color-nav-on: #E6EFFC;
+  --color-neutral-bg: #EEEEEE;
+
+  /* ─── Border ──────────────────────────────────────────────── */
+  --color-border: #E1E1E1;
+  --color-border-subtle: #EEEEEE;
+  --color-status-green-border: #BFE3C8;
+  --color-status-blue-border: #CFE0FB;
+  --color-status-yellow-border: #F5DDAE;
+  --color-status-red-border: #F6C9C5;
+
+  /* ─── Text ────────────────────────────────────────────────── */
+  --color-text-primary: #1D1D1D;
+  --color-text-secondary: #404040;
+  --color-text-muted: #666666;
+  --color-text-faint: #8A8A8A;
+  --color-text-inverse: #ffffff;
+
+  /* ─── Semantic ────────────────────────────────────────────── */
+  --color-success: #1A7A36;
+  --color-success-bg: #E7F5EA;
+  --color-warning: #9A5B00;
+  --color-warning-bg: #FFF3E0;
+  --color-error: #C42B1C;
+  --color-error-bg: #FDECEA;
+  --color-info: #0051C3;
+  --color-info-bg: #F0F6FF;
+
+  /* ─── Shadows (flat: borders do the work) ─────────────────── */
+  --shadow-card: none;
+  --shadow-elevated: 0 4px 12px rgba(0,0,0,.1);
+  --shadow-modal: 0 16px 48px rgba(0,0,0,.18);
+  --shadow-frame: none;
+  --shadow-primary: none;
+  --shadow-primary-sm: none;
+  --shadow-mark: none;
+
+  /* ─── Radius ──────────────────────────────────────────────── */
+  --radius-xs: 4px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 8px;
+  --radius-2xl: 12px;
+  --radius-pill: 999px;
+
+  /* ─── Sizes ───────────────────────────────────────────────── */
+  --sidebar-width: 240px;
+}

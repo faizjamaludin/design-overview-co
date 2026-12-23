@@ -1,0 +1,29 @@
+<ComponentPreview name="pull-from-record-drawer/demo" />
+
+## Usage
+
+```tsx
+import PullFromRecordDrawer from '@/components/shared/PullFromRecordDrawer'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "open, onOpenChange, title", type: "", description: "Visibility and heading." },
+    { name: "search", type: "(query) => Promise<PullRecord[]>", description: "Records as { id, title, subtitle?, detail?, data }." },
+    { name: "onPull", type: "(records) => Promise<void>", description: "Throw to keep it open." },
+    { name: "confirmLabel", type: "(count) => string", description: "Confirm button text." },
+    { name: "multiple", type: "boolean", default: "true", description: "False allows one." },
+    { name: "description, toolbar, willCreate, emptyMessage", type: "", description: "Extra text and controls." },
+  ]}
+/>
+
+## Guidelines
+
+- Say what will be created with `willCreate`.
+- Choices survive a new search.
+
+## Source
+
+<SourceCode path="shared/PullFromRecordDrawer.tsx" />

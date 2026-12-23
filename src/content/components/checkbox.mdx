@@ -1,0 +1,25 @@
+<ComponentPreview name="checkbox/demo" />
+
+## Usage
+
+```tsx
+import { Checkbox } from '@/components/ui/checkbox'
+```
+
+## Three states
+
+Permission and select-all lists use a second component, `CheckBox`, with an indeterminate state.
+
+<ComponentPreview name="checkbox/three-state" />
+
+## Guidelines
+
+- Pair every checkbox with a label.
+- Use `Checkbox` in forms. `CheckBox` is for permission trees and pick lists.
+- `CheckBox` is a plain button with no `role` or `aria-checked`, so screen readers do not hear its state. Give the row around it that information.
+
+## Source
+
+<SourceCode path="ui/checkbox.tsx" />
+
+<SourceCode path="access-levels/CheckBox.tsx" />

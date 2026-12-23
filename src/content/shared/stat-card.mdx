@@ -1,0 +1,30 @@
+<ComponentPreview name="stat-card/demo" />
+
+## Usage
+
+```tsx
+import { StatCard } from '@/components/shared/StatCard'
+
+<StatCard label="Active Projects" value={12} />
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: 'label', type: 'string', description: 'What the figure is. Truncates on one line.' },
+    { name: 'value', type: 'string | number', description: 'The figure.' },
+    { name: 'trend', type: '{ value: number; label?: string }', description: 'Percentage change. Zero or above is green, below is red.' },
+    { name: 'icon, iconColor', type: 'LucideIcon, string', description: 'Accepted for old call sites. Not shown.' },
+    { name: 'className', type: 'string', description: 'Classes on the card.' },
+  ]}
+/>
+
+## Guidelines
+
+- Stats sit in a row at the top of a page: two columns on phones, more from `sm:` up.
+- The trend colour follows the sign. Don't use it where a rise is bad.
+
+## Source
+
+<SourceCode path="shared/StatCard.tsx" />

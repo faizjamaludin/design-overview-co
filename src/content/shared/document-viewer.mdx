@@ -1,0 +1,27 @@
+<Callout variant="info">
+No live preview: it needs the API and an OnlyOffice document server.
+</Callout>
+
+## Usage
+
+```tsx
+import { DocumentViewer } from '@/components/shared/DocumentViewer'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "target", type: "{ id, title, mode?: 'view' | 'edit', template? } | null", description: "What to open. Null closes it." },
+    { name: "onClose", type: "() => void", description: "Called on close or when opening fails." },
+  ]}
+/>
+
+## Guidelines
+
+- Nearly full screen. Clicking outside does not close it, so edits are not lost.
+- If editing is refused it opens read only.
+
+## Source
+
+<SourceCode path="shared/DocumentViewer.tsx" />

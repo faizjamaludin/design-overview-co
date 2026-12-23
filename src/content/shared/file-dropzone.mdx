@@ -1,0 +1,28 @@
+<ComponentPreview name="file-dropzone/demo" />
+
+## Usage
+
+```tsx
+import { FileDropzone } from '@/components/shared/FileDropzone'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "file", type: "File | null", description: "Current file." },
+    { name: "accept", type: "string", description: "Types the file picker offers." },
+    { name: "hint", type: "string", description: "Allowed types and size." },
+    { name: "label", type: "string", description: "Accessible name." },
+    { name: "onSelect", type: "(file) => void", description: "Called with the file." },
+  ]}
+/>
+
+## Guidelines
+
+- `accept` limits the picker only. A dropped file of any type is passed on, so check it in `onSelect`.
+- It works with Enter and Space.
+
+## Source
+
+<SourceCode path="shared/FileDropzone.tsx" />

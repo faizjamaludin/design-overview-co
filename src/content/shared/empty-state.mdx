@@ -1,0 +1,27 @@
+<ComponentPreview name="empty-state/demo" />
+
+## Usage
+
+```tsx
+import { EmptyState } from '@/components/shared/EmptyState'
+```
+
+## Props
+
+<PropsTable
+  rows={[
+    { name: "icon", type: "LucideIcon", description: "Icon in the tile." },
+    { name: "title", type: "string", description: "What is missing." },
+    { name: "description", type: "string", description: "What to do." },
+    { name: "action", type: "{ label, onClick }", description: "Optional button with a plus icon." },
+  ]}
+/>
+
+## Guidelines
+
+- Use it inside a card or table body.
+- Show it instead of made-up data.
+
+## Source
+
+<SourceCode path="shared/EmptyState.tsx" />
