@@ -23,3 +23,65 @@ Badges are flat `radius-xs` chips. Match the colour to the meaning, and always w
 ## Source
 
 <SourceCode path="ui/badge.tsx" />
+
+## Count badge
+
+A small count beside a tab or toggle label.
+
+<ComponentPreview name="count-badge/demo" />
+
+### Usage
+
+```tsx
+import { CountBadge } from '@/components/shared/CountBadge'
+```
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "count", type: "number", description: "The number." },
+    { name: "active", type: "boolean", default: "false", description: "For use on a filled button." },
+  ]}
+/>
+
+### Guidelines
+
+- Never write counts as text such as "Change Orders (2)".
+- Hide it when the count is zero.
+
+### Source
+
+<SourceCode path="shared/CountBadge.tsx" />
+
+## Auto fill badge
+
+Says where a filled-in value came from.
+
+<ComponentPreview name="auto-fill-badge/demo" />
+
+### Usage
+
+```tsx
+import AutoFillBadge from '@/components/shared/AutoFillBadge'
+```
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "source", type: "string", description: "Where the value came from." },
+    { name: "overridden", type: "boolean", default: "false", description: "The user changed it." },
+    { name: "onReset", type: "() => void", description: "Restores it. Reset shows only when overridden." },
+    { name: "className", type: "string", description: "Extra classes." },
+  ]}
+/>
+
+### Guidelines
+
+- Put it directly under the field.
+- Keep the value editable. Edited values turn amber.
+
+### Source
+
+<SourceCode path="shared/AutoFillBadge.tsx" />

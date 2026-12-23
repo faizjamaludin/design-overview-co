@@ -10,8 +10,37 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/comp
 
 - Wrap it in a `TooltipProvider`.
 - Touch screens have no hover, so never hide required information in one.
-- For a hint beside a field label use [Info Tip](/docs/components/info-tip).
+- For a hint beside a field label use Info tip, below.
 
 ## Source
 
 <SourceCode path="ui/tooltip.tsx" />
+
+## Info tip
+
+An info icon with a hint.
+
+<ComponentPreview name="info-tip/demo" />
+
+### Usage
+
+```tsx
+import { InfoTip } from '@/components/shared/InfoTip'
+```
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "text", type: "string", description: "The hint, also the button’s accessible name." },
+  ]}
+/>
+
+### Guidelines
+
+- Pass it to `FormField`’s `hint`.
+- Explain the field here. Placeholders show an example, not instructions.
+
+### Source
+
+<SourceCode path="shared/InfoTip.tsx" />

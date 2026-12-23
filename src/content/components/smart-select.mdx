@@ -73,3 +73,71 @@ The preview uses sample records. Nothing is saved.
 <SourceCode path="shared/ProjectSelect.tsx" />
 
 <SourceCode path="shared/ClientSelect.tsx" />
+
+## Searchable select
+
+A fixed list with a search box.
+
+<ComponentPreview name="searchable-select/demo" />
+
+### Usage
+
+```tsx
+import SearchableSelect from '@/components/shared/SearchableSelect'
+```
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "value, onValueChange", type: "string", description: "Selection." },
+    { name: "options", type: "{ value, label, sublabel? }[]", description: "Choices." },
+    { name: "placeholder, searchPlaceholder, emptyMessage", type: "string", description: "Texts." },
+    { name: "disabled, className", type: "", description: "As usual." },
+  ]}
+/>
+
+### Guidelines
+
+- For lists too long for [Select](/docs/components/select).
+- Smart Select, above, does the same and more.
+
+### Source
+
+<SourceCode path="shared/SearchableSelect.tsx" />
+
+## Async search select
+
+A compact search-as-you-type picker.
+
+<ComponentPreview name="async-search-select/demo" />
+
+### Usage
+
+```tsx
+import AsyncSearchSelect from '@/components/shared/AsyncSearchSelect'
+```
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "value", type: "string", description: "Selected id, or empty." },
+    { name: "displayValue", type: "string", description: "Text on the trigger." },
+    { name: "onSelect", type: "(option) => void", description: "Called with { id, label, sublabel }." },
+    { name: "search", type: "(query) => Promise<option[]>", description: "The lookup." },
+    { name: "minChars", type: "number", default: "1", description: "Characters before it searches." },
+    { name: "debounceMs", type: "number", default: "300", description: "Delay after typing." },
+    { name: "placeholder, emptyMessage", type: "string", description: "Trigger and no-result text." },
+    { name: "disabled, className", type: "", description: "As usual." },
+  ]}
+/>
+
+### Guidelines
+
+- 32px high, for dense rows such as line items.
+- For a normal form field use Smart Select, above.
+
+### Source
+
+<SourceCode path="shared/AsyncSearchSelect.tsx" />

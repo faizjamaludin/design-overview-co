@@ -41,3 +41,65 @@ import FormField from '@/components/shared/FormField'
 <SourceCode path="ui/input.tsx" />
 
 <SourceCode path="shared/FormField.tsx" />
+
+## Field
+
+A minimal label and control wrapper.
+
+<ComponentPreview name="field/demo" />
+
+### Usage
+
+```tsx
+import { Field } from '@/components/shared/Field'
+```
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "label", type: "string", description: "Field label." },
+    { name: "required", type: "boolean", default: "false", description: "Red dot." },
+  ]}
+/>
+
+### Guidelines
+
+- It has no error or hint, and its label is not linked to the control. Prefer [Form Field](/docs/components/input#with-form-field).
+
+### Source
+
+<SourceCode path="shared/Field.tsx" />
+
+## Postcode and state
+
+Fills the Malaysian state from the postcode.
+
+<ComponentPreview name="postcode-state-fields/demo" />
+
+### Usage
+
+```tsx
+import PostcodeStateFields from '@/components/shared/PostcodeStateFields'
+```
+
+<Callout variant="info">
+The preview uses sample lookups. Try a postcode starting 40 or 50.
+</Callout>
+
+### Props
+
+<PropsTable
+  rows={[
+    { name: "postcode, state", type: "string", description: "Current values." },
+    { name: "onPostcode, onState", type: "(value) => void", description: "Setters." },
+  ]}
+/>
+
+### Guidelines
+
+- Only a typed postcode changes the state, so saved addresses are never overwritten on load.
+
+### Source
+
+<SourceCode path="shared/PostcodeStateFields.tsx" />
